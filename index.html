@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>HTML Media Elements Task</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 20px;
+            background: url("https://i.pinimg.com/736x/1f/c0/ca/1fc0ca5accc92588f77ea109e0f19c3b.jpg") no-repeat center center;
+            background-size: cover;
+        }
+
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+        }
+
+
+        h1 {
+            text-align: center;
+            color: #171616;
+            font-size: 28px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            margin-bottom: 10px;
+            transition: text-shadow 0.3s ease;
+        }
+
+        h1:hover {
+            text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        .media-box {
+            background-color: #7d0505;
+            padding: 30px;
+            border-radius: 16px;
+            border: none;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .media-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 30px 80px rgba(175, 34, 34, 0.25);
+        }
+
+        .media-box h2 {
+            color: #f2f2f3;
+            font-size: 20px;
+            font-weight: 600;
+            letter-spacing: 0.3px;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+
+        .media-box h2:hover {
+            color: #cfcdd1;
+            transform: translateX(5px);
+        }
+
+        audio,
+        video {
+            width: 100%;
+            border-radius: 12px;
+            filter: grayscale(60%) blur(1px);
+            transition: filter 0.4s ease, box-shadow 0.4s ease;
+            display: block;
+        }
+
+        audio:hover,
+        video:hover {
+            filter: grayscale(0%) blur(0);
+            box-shadow: 0 8px 20px rgba(3, 11, 48, 0.4);
+            transform: scale(1.02);
+        }
+
+        footer {
+            margin-top: 30px;
+            padding: 20px;
+            width: 100%;
+            text-align: center;
+            color: #ffffff;
+            background-color: rgba(0, 0, 0, 0.3);
+            border-radius: 12px;
+            font-size: 16px;
+        }
+
+        @media (max-width: 640px) {
+            .container {
+                padding: 20px;
+                gap: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .media-box {
+                padding: 20px;
+            }
+        }
+
+        .site-footer {
+            margin-top: 50px;
+            padding: 20px 40px;
+            width: 100%;
+            text-align: center;
+            background-color: #6c0909;
+            border-top: 1px solid #1e293b;
+        }
+
+        .site-footer p {
+            color: #fefeff;
+            font-size: 14px;
+            margin: 5px 0;
+            letter-spacing: 0.5px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+        <h1>HTML Media Elements Task</h1>
+
+        <section class="media-box">
+            <h2>Audio Content Section</h2>
+
+            <audio controls autoplay muted loop>
+                <source src="assets/From KlickPin CF Pins by you panosundaki Pin.mp4" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </section>
+
+        <section class="media-box">
+            <h2>Video Content Section</h2>
+
+            <video controls autoplay muted width="500">
+                <source src="assets/From KlickPin CF …………………………… (1).mp4" type="video/mp4">
+
+                <track kind="captions" srclang="en" label="English">
+
+                Your browser does not support the video tag.
+            </video>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <p>©️ Created by Sejal Singh</p>
+    </footer>
+
+</body>
+
+</html>
